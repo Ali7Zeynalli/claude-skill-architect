@@ -1,0 +1,5 @@
+{
+  "name": "Claude Skill Architect",
+  "description": "A visual generator for Claude Agent Skills. Create, configure, and preview SKILL.md files using AI assistance or manual controls.",
+  "requestFramePermissions": []
+}
